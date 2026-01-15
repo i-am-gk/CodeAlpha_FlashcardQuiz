@@ -1,16 +1,51 @@
-# codealpha_flashcard_quiz
+# CodeAlpha - Flashcard Quiz App
 
-A new Flutter project.
+This is Task 1 of the CodeAlpha App Development Internship.
 
-## Getting Started
+## Project Overview
 
-This project is a starting point for a Flutter application.
+The Flashcard Quiz App allows users to:
 
-A few resources to get you started if this is your first Flutter project:
+- Add new flashcards (questions and answers)
+- Take quizzes using saved flashcards
+- Edit existing flashcards
+- Delete flashcards
+- Navigate between flashcards
+- Data is saved locally using SharedPreferences
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Clean and modern UI
+- Animations for better user experience
+- Persistent local storage
+- Multi-screen navigation
+- Fully functional CRUD operations
+
+## Technologies Used
+
+- Flutter
+- Dart
+- SharedPreferences
+
+## How to Run
+
+1. Clone the repository:
+
+git clone https://github.com/i-am-gk/CodeAlpha_FlashcardQuiz.git
+
+2. Navigate to project folder:
+
+cd CodeAlpha_FlashcardQuiz
+
+3. Install dependencies:
+
+flutter pub get
+
+4. Run the app:
+
+flutter run
+
+## Developer
+
+Created by: i-am-gk  
+For: CodeAlpha Internship Program
